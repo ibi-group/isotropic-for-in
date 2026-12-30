@@ -1,7 +1,7 @@
 # isotropic-for-in
 
 [![npm version](https://img.shields.io/npm/v/isotropic-for-in.svg)](https://www.npmjs.com/package/isotropic-for-in)
-[![License](https://img.shields.io/npm/l/isotropic-for-in.svg)](https://github.com/ibi-group/isotropic-for-in/blob/main/LICENSE)
+[![License](https://img.shields.io/npm/l/isotropic-for-in.svg)](https://github.com/ibi-group/isotropic-for-in/blob/main/LICENSE.md)
 ![](https://img.shields.io/badge/tests-passing-brightgreen.svg)
 ![](https://img.shields.io/badge/coverage-100%25-brightgreen.svg)
 
